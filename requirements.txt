@@ -92,7 +92,7 @@ sentry-sdk==2.73.0
     # via -r requirements.in
 soupsieve==4.0
     # via beautifulsoup4
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via django
 telepath==0.3.1
     # via wagtail
